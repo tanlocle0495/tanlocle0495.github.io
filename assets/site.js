@@ -1,10 +1,20 @@
 // Public website settings. Do not put secrets or API keys here.
 const SITE_CONFIG = {
   primaryEmail: 'letanloc1941995@gmail.com',
-  supportEmail: '', // Optional second public email address
+  supportEmail: 'andrewpixelstudio.support@gmail.com', // the support email shown in the games
   games: {
-    checkers: { googlePlay: '', appStore: '', screenshots: [] },
-    zigvane: { googlePlay: '', appStore: '', screenshots: [] }
+    checkers: { googlePlay: '', appStore: '', screenshots: [
+      { src: '/assets/screenshots/checkers/01_home.jpg', alt: 'Home screen' },
+      { src: '/assets/screenshots/checkers/02_play.jpg', alt: 'Playing against the computer' },
+      { src: '/assets/screenshots/checkers/03_puzzles.jpg', alt: 'Puzzles' },
+      { src: '/assets/screenshots/checkers/06_two_players.jpg', alt: 'Two players on one phone' }
+    ] },
+    zigvane: { googlePlay: '', appStore: '', screenshots: [
+      { src: '/assets/screenshots/zigvane/01_home.jpg', alt: 'Home screen' },
+      { src: '/assets/screenshots/zigvane/02_board.jpg', alt: 'A puzzle level' },
+      { src: '/assets/screenshots/zigvane/04_hint.jpg', alt: 'Using a hint' },
+      { src: '/assets/screenshots/zigvane/06_daily.jpg', alt: 'Daily challenge' }
+    ] }
   }
 };
 // Screenshots example: { src: '/assets/screenshots/checkers/home.webp', alt: 'Checkers home screen' }
